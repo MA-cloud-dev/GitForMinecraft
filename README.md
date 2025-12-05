@@ -1,0 +1,2 @@
+# GitForMinecraft
+这是一个基于git和Python实现的我的世界快捷存档和版本回退工具
