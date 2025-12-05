@@ -1,2 +1,4 @@
 # GitForMinecraft
 这是一个基于git和Python实现的我的世界快捷存档和版本回退工具
+安装相关依赖之后,直接启动其中的MinecraftActiveGit工具即可
+然后选择需要进行存档的游戏版本路径即可
